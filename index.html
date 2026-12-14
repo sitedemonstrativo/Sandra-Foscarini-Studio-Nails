@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandra Foscarini Studio Nails | Nail Designer em Curitiba - Boqueirão</title>
+  <meta name="description" content="Sandra Foscarini Studio Nails — Nail Designer no Boqueirão, Curitiba. Manicura Russa, Alinhamento de Lâmina (Blindagem), Esmaltação em Gel Nivelada, Alongamento e Decorações. ★ 5,0 (59 avaliações). Agende pelo WhatsApp." />
+  <meta name="theme-color" content="#6E1F2E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #2E2422;
+      background: #FBF8F5;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    :root {
+      --bg: #FBF8F5;
+      --bg-soft: #F3ECE6;
+      --sand: #E8DDD3;
+      --graphite: #2E2422;
+      --coffee: #4A3A35;
+      --wine: #6E1F2E;
+      --wine-dark: #521522;
+      --rose: #B07A82;
+      --rose-soft: #E9CFD2;
+      --white: #FFFFFF;
+      --shadow-sm: 0 4px 14px rgba(46,36,34,0.06);
+      --shadow-md: 0 10px 30px rgba(46,36,34,0.10);
+      --shadow-lg: 0 20px 50px rgba(46,36,34,0.16);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --transition: all .35s cubic-bezier(.22,.61,.36,1);
+      --max: 1200px;
+    }
+    h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--graphite); line-height: 1.15; }
+    a { text-decoration: none; color: inherit; }
+    img, video { max-width: 100%; display: block; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    .section { padding: 100px 0; position: relative; }
+    .section-head { text-align: center; max-width: 760px; margin: 0 auto 60px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: .78rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--wine);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .section-head h2 { font-size: clamp(2rem, 4.2vw, 3.1rem); margin-bottom: 18px; }
+    .section-head p { color: var(--coffee); font-size: 1.02rem; opacity: .88; }
+
+    /* ============================================================
+       BUTTONS
+    ============================================================ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: .95rem;
+      letter-spacing: .01em;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .btn i { font-size: 1rem; }
+    .btn-primary {
+      background: var(--wine);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(110,31,46,.32);
+    }
+    .btn-primary:hover { background: var(--wine-dark); transform: translateY(-2px); box-shadow: 0 16px 34px rgba(110,31,46,.42); }
+    .btn-outline {
+      background: transparent;
+      color: var(--graphite);
+      border: 1.5px solid rgba(46,36,34,.28);
+    }
+    .btn-outline:hover { border-color: var(--wine); color: var(--wine); background: rgba(110,31,46,.05); }
+    .btn-light {
+      background: rgba(255,255,255,.14);
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,.5);
+      backdrop-filter: blur(6px);
+    }
+    .btn-light:hover { background: rgba(255,255,255,.26); transform: translateY(-2px); }
+    .btn-sm { padding: 11px 22px; font-size: .86rem; }
+
+    /* ============================================================
+       HEADER / NAV
+    ============================================================ */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      transition: var(--transition);
+      padding: 18px 0;
+      background: rgba(251,248,245,0);
+    }
+    .header.scrolled {
+      background: rgba(251,248,245,.94);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 6px 24px rgba(46,36,34,.08);
+      padding: 12px 0;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      line-height: 1.05;
+    }
+    .logo-mark {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--wine), var(--rose));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      flex-shrink: 0;
+    }
+    .logo-text { font-size: 1.12rem; color: var(--graphite); transition: var(--transition); }
+    .logo-text small { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--wine); font-weight: 600; }
+    .header.scrolled .logo-text, .header.scrolled .nav-links a { color: var(--graphite); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: .9rem;
+      font-weight: 500;
+      color: #fff;
+      position: relative;
+      transition: var(--transition);
+      text-shadow: 0 1px 8px rgba(0,0,0,.35);
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: -6px;
+      width: 0; height: 2px;
+      background: var(--wine);
+      transition: var(--transition);
+    }
+    .nav-links a:hover::after { width: 100%; }
+    .header.scrolled .nav-links a { text-shadow: none; }
+    .header.scrolled .nav-links a:hover { color: var(--wine); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .nav-cta .btn { padding: 12px 24px; font-size: .88rem; }
+    .header:not(.scrolled) .nav-cta .btn-primary { background: #fff; color: var(--wine); box-shadow: 0 10px 26px rgba(0,0,0,.22); }
+    .header:not(.scrolled) .nav-cta .btn-primary:hover { background: var(--rose-soft); }
+    .menu-toggle {
+      display: none;
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.16);
+      color: #fff;
+      font-size: 1.2rem;
+      place-items: center;
+      transition: var(--transition);
+    }
+    .header.scrolled .menu-toggle { background: var(--bg-soft); color: var(--graphite); }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+      padding: 140px 0 90px;
+    }
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(115deg, rgba(24,14,16,.82) 0%, rgba(40,22,26,.58) 45%, rgba(60,30,36,.32) 100%),
+        radial-gradient(circle at 80% 20%, rgba(110,31,46,.35), transparent 55%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.13);
+      border: 1px solid rgba(255,255,255,.28);
+      backdrop-filter: blur(8px);
+      font-size: .8rem;
+      font-weight: 500;
+      letter-spacing: .02em;
+      margin-bottom: 26px;
+    }
+    .hero-badge i { color: #F2C9A0; }
+    .hero h1 {
+      color: #fff;
+      font-size: clamp(2.4rem, 5.6vw, 4.2rem);
+      font-weight: 600;
+      letter-spacing: -.01em;
+      margin-bottom: 22px;
+      text-shadow: 0 4px 30px rgba(0,0,0,.35);
+    }
+    .hero h1 em { font-style: italic; color: #F3D6C0; }
+    .hero p.lead {
+      font-size: clamp(1rem, 1.6vw, 1.16rem);
+      color: rgba(255,255,255,.92);
+      max-width: 620px;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 42px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255,255,255,.18);
+    }
+    .hero-meta-item { display: flex; align-items: center; gap: 10px; font-size: .86rem; color: rgba(255,255,255,.9); }
+    .hero-meta-item i { color: #F2C9A0; font-size: 1rem; }
+    .hero-scroll {
+      position: absolute;
+      bottom: 26px; left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: rgba(255,255,255,.75);
+      font-size: 1.3rem;
+      animation: bounce 2.2s infinite;
+    }
+    @keyframes bounce { 0%,100%{transform:translate(-50%,0)} 50%{transform:translate(-50%,10px)} }
+
+    /* ============================================================
+       SERVICES
+    ============================================================ */
+    .services { background: var(--bg); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 26px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 34px 30px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(232,221,211,.7);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 4px;
+      background: linear-gradient(90deg, var(--wine), var(--rose));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition);
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 56px; height: 56px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(110,31,46,.1), rgba(176,122,130,.16));
+      color: var(--wine);
+      display: grid; place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 20px;
+    }
+    .service-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
+    .service-card p { font-size: .93rem; color: var(--coffee); opacity: .9; margin-bottom: 22px; flex-grow: 1; }
+    .service-card .btn { align-self: flex-start; }
+
+    /* DIFERENCIAIS */
+    .differentials {
+      margin-top: 70px;
+      background: linear-gradient(135deg, #2E2422 0%, #4A2A30 100%);
+      border-radius: 26px;
+      padding: 56px 48px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .differentials::after {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 280px; height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(176,122,130,.35), transparent 70%);
+    }
+    .differentials h3 {
+      color: #fff;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+    .differentials > p { color: rgba(255,255,255,.8); margin-bottom: 36px; position: relative; z-index: 1; max-width: 600px; }
+    .diff-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 22px;
+      position: relative;
+      z-index: 1;
+    }
+    .diff-item {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-sm);
+      padding: 22px 20px;
+      transition: var(--transition);
+    }
+    .diff-item:hover { background: rgba(255,255,255,.13); transform: translateY(-4px); }
+    .diff-item i { color: #F2C9A0; font-size: 1.3rem; margin-bottom: 12px; display: block; }
+    .diff-item h4 { color: #fff; font-size: 1.15rem; margin-bottom: 6px; }
+    .diff-item p { color: rgba(255,255,255,.78); font-size: .86rem; }
+
+    /* ============================================================
+       GALLERY
+    ============================================================ */
+    .gallery { background: var(--bg-soft); }
+    .gallery-category {
+      margin-bottom: 64px;
+    }
+    .gallery-category:last-child { margin-bottom: 0; }
+    .cat-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .cat-header h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-bottom: 6px; }
+    .cat-header p { font-size: .92rem; color: var(--coffee); opacity: .85; max-width: 680px; }
+    .cat-tag {
+      display: inline-block;
+      font-size: .72rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--wine);
+      font-weight: 600;
+      background: rgba(110,31,46,.08);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .carousel-wrap { position: relative; }
+    .carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scroll-snap-type: x mandatory;
+      padding: 6px 2px 18px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .carousel::-webkit-scrollbar { display: none; }
+    .carousel-item {
+      flex: 0 0 auto;
+      width: 260px;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      scroll-snap-align: start;
+      cursor: pointer;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      background: var(--sand);
+    }
+    .carousel-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .6s cubic-bezier(.22,.61,.36,1);
+    }
+    .carousel-item:hover { box-shadow: var(--shadow-md); }
+    .carousel-item:hover img { transform: scale(1.07); }
+    .carousel-item::after {
+      content: '\f00e';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      position: absolute;
+      top: 12px; right: 12px;
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.85);
+      color: var(--wine);
+      display: grid; place-items: center;
+      font-size: .8rem;
+      opacity: 0;
+      transform: scale(.7);
+      transition: var(--transition);
+    }
+    .carousel-item:hover::after { opacity: 1; transform: scale(1); }
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--wine);
+      box-shadow: var(--shadow-md);
+      display: grid; place-items: center;
+      font-size: .95rem;
+      z-index: 5;
+      transition: var(--transition);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .carousel-wrap:hover .carousel-btn { opacity: 1; pointer-events: auto; }
+    .carousel-btn:hover { background: var(--wine); color: #fff; }
+    .carousel-btn.prev { left: -10px; }
+    .carousel-btn.next { right: -10px; }
+    @media (hover: none) {
+      .carousel-btn { opacity: 1; pointer-events: auto; width: 38px; height: 38px; }
+    }
+
+    /* LIGHTBOX */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(20,12,14,.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      backdrop-filter: blur(6px);
+    }
+    .lightbox.active { display: flex; animation: fadeIn .3s ease; }
+    @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 88vh;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      object-fit: contain;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 24px; right: 28px;
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.12);
+      color: #fff;
+      font-size: 1.2rem;
+      display: grid; place-items: center;
+      transition: var(--transition);
+    }
+    .lightbox-close:hover { background: var(--wine); transform: rotate(90deg); }
+
+    /* ============================================================
+       CURSOS
+    ============================================================ */
+    .courses {
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+    }
+    .courses-inner {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F6EEE8 100%);
+      border: 1px solid rgba(232,221,211,.9);
+      border-radius: 28px;
+      padding: 64px 56px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    .courses-inner::before {
+      content: '';
+      position: absolute;
+      top: -120px; left: -120px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(110,31,46,.09), transparent 70%);
+    }
+    .courses-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .courses-layout h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin-bottom: 18px; }
+    .courses-layout p { color: var(--coffee); margin-bottom: 18px; font-size: .98rem; }
+    .courses-list { display: grid; gap: 14px; margin-bottom: 30px; }
+    .courses-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: .93rem;
+      color: var(--graphite);
+    }
+    .courses-list i { color: var(--wine); margin-top: 4px; flex-shrink: 0; }
+    .courses-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+    .courses-side {
+      display: grid;
+      gap: 16px;
+    }
+    .course-highlight {
+      background: #fff;
+      border: 1px solid rgba(232,221,211,.9);
+      border-radius: var(--radius-sm);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    .course-highlight:hover { transform: translateX(6px); box-shadow: var(--shadow-md); border-color: rgba(110,31,46,.25); }
+    .course-highlight h4 { font-size: 1.2rem; margin-bottom: 6px; }
+    .course-highlight p { font-size: .87rem; color: var(--coffee); margin: 0; opacity: .88; }
+    .course-highlight .ch-tag {
+      font-size: .7rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--wine);
+      font-weight: 600;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    /* ============================================================
+       ABOUT
+    ============================================================ */
+    .about { background: var(--bg-soft); }
+    .about-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about-photo {
+      position: relative;
+    }
+    .about-photo img {
+      width: 100%;
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .about-photo::after {
+      content: '';
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 2px solid rgba(110,31,46,.35);
+      border-radius: 24px;
+      z-index: -1;
+    }
+    .about-content h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin-bottom: 18px; }
+    .about-content p { color: var(--coffee); margin-bottom: 16px; font-size: .98rem; }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 30px 0;
+    }
+    .about-stat {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(232,221,211,.8);
+    }
+    .about-stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: var(--wine);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .about-stat span { font-size: .78rem; color: var(--coffee); opacity: .85; }
+
+    /* ============================================================
+       REVIEWS
+    ============================================================ */
+    .reviews { background: var(--bg); }
+    .reviews-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border-radius: 999px;
+      padding: 12px 24px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(232,221,211,.8);
+      margin-top: 20px;
+    }
+    .reviews-summary .stars { color: #E0A73C; font-size: .95rem; letter-spacing: 2px; }
+    .reviews-summary span { font-size: .85rem; color: var(--coffee); font-weight: 500; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .review-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(232,221,211,.7);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+    .review-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .review-stars { color: #E0A73C; font-size: .85rem; letter-spacing: 2px; margin-bottom: 14px; }
+    .review-text {
+      font-size: .93rem;
+      color: var(--coffee);
+      font-style: italic;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(232,221,211,.8);
+    }
+    .review-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--wine), var(--rose));
+      color: #fff;
+      display: grid; place-items: center;
+      font-weight: 600;
+      font-size: .85rem;
+      flex-shrink: 0;
+    }
+    .review-author strong { font-size: .9rem; color: var(--graphite); font-weight: 600; display: block; }
+    .review-author small { font-size: .75rem; color: var(--coffee); opacity: .7; }
+
+    /* ============================================================
+       LOCATION / CONTACT
+    ============================================================ */
+    .location { background: var(--bg-soft); }
+    .location-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+    .location-info { display: flex; flex-direction: column; gap: 22px; }
+    .location-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(232,221,211,.8);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .location-card i {
+      width: 46px; height: 46px;
+      border-radius: 14px;
+      background: rgba(110,31,46,.09);
+      color: var(--wine);
+      display: grid; place-items: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .location-card h4 { font-size: 1.15rem; margin-bottom: 4px; }
+    .location-card p { font-size: .9rem; color: var(--coffee); margin: 0; }
+    .location-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .map-wrap {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      min-height: 440px;
+      border: 1px solid rgba(232,221,211,.8);
+      background: #fff;
+    }
+    .map-wrap iframe { width: 100%; height: 100%; min-height: 440px; border: 0; display: block; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background: #2A1F1D;
+      color: rgba(255,255,255,.82);
+      padding: 70px 0 30px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+    .footer .logo-text { color: #fff; }
+    .footer .logo-text small { color: var(--rose-soft); }
+    .footer p { font-size: .88rem; color: rgba(255,255,255,.68); margin-top: 16px; max-width: 300px; line-height: 1.7; }
+    .footer h5 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: .78rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #F2C9A0;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .footer-links { display: grid; gap: 10px; }
+    .footer-links a { font-size: .9rem; color: rgba(255,255,255,.72); transition: var(--transition); }
+    .footer-links a:hover { color: #fff; padding-left: 4px; }
+    .footer-contact { display: grid; gap: 12px; }
+    .footer-contact a, .footer-contact span {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .88rem;
+      color: rgba(255,255,255,.72);
+      transition: var(--transition);
+    }
+    .footer-contact a:hover { color: #fff; }
+    .footer-contact i { color: var(--rose-soft); margin-top: 3px; width: 16px; text-align: center; }
+    .footer-social {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .footer-social a {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.08);
+      color: #fff;
+      display: grid; place-items: center;
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .footer-social a:hover { background: var(--wine); transform: translateY(-3px); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: .8rem;
+      color: rgba(255,255,255,.5);
+    }
+
+    /* ============================================================
+       WHATSAPP FLOAT
+    ============================================================ */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 900;
+      width: 62px; height: 62px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: grid; place-items: center;
+      font-size: 1.7rem;
+      box-shadow: 0 10px 30px rgba(37,211,102,.45);
+      transition: var(--transition);
+      animation: pulse 2.4s infinite;
+    }
+    .whatsapp-float:hover { transform: scale(1.08); background: #1EBE5A; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37,211,102,.5); }
+      70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
+
+    /* ============================================================
+       REVEAL ANIMATION
+    ============================================================ */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: grid; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background: rgba(251,248,245,.98);
+        backdrop-filter: blur(16px);
+        padding: 24px;
+        gap: 20px;
+        box-shadow: 0 20px 40px rgba(46,36,34,.14);
+        border-radius: 0 0 20px 20px;
+      }
+      .nav-links.open a { color: var(--graphite); text-shadow: none; font-size: 1rem; }
+      .nav-cta .btn-primary { display: none; }
+      .about-layout { grid-template-columns: 1fr; gap: 48px; }
+      .about-photo { max-width: 420px; margin: 0 auto; }
+      .courses-layout { grid-template-columns: 1fr; gap: 36px; }
+      .location-layout { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .section { padding: 74px 0; }
+      .hero { padding: 120px 0 70px; }
+      .hero-meta { gap: 18px; }
+      .differentials { padding: 40px 26px; }
+      .courses-inner { padding: 40px 26px; }
+      .carousel-item { width: 210px; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-stats { gap: 10px; }
+      .about-stat { padding: 16px 10px; }
+      .about-stat strong { font-size: 1.4rem; }
+      .courses-cta { flex-direction: column; align-items: stretch; }
+      .courses-cta .btn { justify-content: center; }
+      .lightbox-close { top: 14px; right: 14px; width: 42px; height: 42px; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 18px; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn { justify-content: center; }
+      .carousel-item { width: 170px; }
+      .whatsapp-float { width: 54px; height: 54px; font-size: 1.45rem; bottom: 18px; right: 18px; }
+      .location-actions { flex-direction: column; }
+      .location-actions .btn { justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo" aria-label="Sandra Foscarini Studio Nails — Início">
+        <span class="logo-mark">SF</span>
+        <span class="logo-text">Sandra Foscarini<small>Studio Nails</small></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn btn-primary btn-sm" target="_blank" rel="noopener"
+           href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Nails.">
+          <i class="fa-brands fa-whatsapp"></i> Agendar horário
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="inicio">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="">
+      <source src="VID-20261214-WA0101.mp4" type="video/mp4" />
+      Seu navegador não suporta vídeo em HTML5.
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-location-dot"></i>
+          Boqueirão, Curitiba
+          <span style="opacity:.5">•</span>
+          4 anos de experiência
+          <span style="opacity:.5">•</span>
+          <i class="fa-solid fa-star" style="font-size:.72rem"></i> 5,0 (59 avaliações)
+        </div>
+
+        <h1>Unhas com <em>acabamento preciso</em>, alinhamento impecável e saúde em primeiro lugar.</h1>
+
+        <p class="lead">
+          Manicura Russa, Alinhamento de Lâmina (Blindagem), Esmaltação em Gel Nivelada e Alongamento — técnica, cuidado e naturalidade para valorizar suas mãos no Boqueirão, Curitiba.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Nails.%20Pode%20me%20ajudar%3F">
+            <i class="fa-brands fa-whatsapp"></i> Agendar pelo WhatsApp
+          </a>
+          <a class="btn btn-light" href="#servicos">
+            <i class="fa-solid fa-hand-sparkles"></i> Ver serviços &amp; galeria
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-meta-item"><i class="fa-solid fa-award"></i> Técnica Russa &amp; Blindagem</div>
+          <div class="hero-meta-item"><i class="fa-solid fa-shield-heart"></i> Luvas e ferramentas de precisão</div>
+          <div class="hero-meta-item"><i class="fa-solid fa-clock"></i> Horário agendado respeitado</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#servicos" class="hero-scroll" aria-label="Rolar para serviços">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ======================= SERVIÇOS ======================= -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Serviços Principais</span>
+        <h2>Técnica, precisão e saúde das unhas em cada detalhe</h2>
+        <p>Cada procedimento é conduzido com cuidado técnico, materiais de qualidade e atenção ao formato natural das suas unhas.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 1 -->
+        <article class="service-card reveal reveal-delay-1">
+          <div class="service-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+          <h3>Manicura Russa</h3>
+          <p>Limpeza e acabamento de cutícula de alta precisão, proporcionando contorno limpo e valorização imediata da lâmina ungueal.</p>
+          <a class="btn btn-outline btn-sm" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Manicura%20Russa.">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento no WhatsApp
+          </a>
+        </article>
+
+        <!-- 2 -->
+        <article class="service-card reveal reveal-delay-2">
+          <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Alinhamento de Lâmina (Blindagem)</h3>
+          <p>Técnica russa de blindagem que corrige assimetrias e reforça as unhas naturais para crescerem sem descamar ou quebrar. Ideal para manter unhas naturais fortes ou alongar a unha natural com segurança. Opções: branquinho renda, nude, rosa translúcido, rosa nude, azul pastel e cor natural — com possibilidade de esmaltação em gel.</p>
+          <a class="btn btn-outline btn-sm" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Quero%20saber%20mais%20sobre%20Alinhamento%20de%20L%C3%A2mina%20(Blindagem).">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento no WhatsApp
+          </a>
+        </article>
+
+        <!-- 3 -->
+        <article class="service-card reveal reveal-delay-3">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Esmaltação em Gel Nivelada</h3>
+          <p>Nivelamento prévio das unhas para evitar ondulações, entregando brilho intenso, superfície uniforme e alta durabilidade sem lascar.</p>
+          <a class="btn btn-outline btn-sm" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Esmalta%C3%A7%C3%A3o%20em%20Gel%20Nivelada.">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento no WhatsApp
+          </a>
+        </article>
+
+        <!-- 4 -->
+        <article class="service-card reveal reveal-delay-1">
+          <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+          <h3>Alongamento de Unhas (Gel / Polygel)</h3>
+          <p>Estrutura equilibrada, naturalidade e resistência no dia a dia — com formato e comprimento personalizados para o seu estilo.</p>
+          <a class="btn btn-outline btn-sm" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Quero%20um%20or%C3%A7amento%20para%20Alongamento%20de%20Unhas%20(Gel%20%2F%20Polygel).">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento no WhatsApp
+          </a>
+        </article>
+
+        <!-- 5 -->
+        <article class="service-card reveal reveal-delay-2">
+          <div class="service-icon"><i class="fa-solid fa-paintbrush"></i></div>
+          <h3>Decorações por Unha</h3>
+          <p>Opções delicadas ou elaboradas — pó perolado, francesa, folha de ouro/prata, lantejoulas, adesivos simples e decorações artísticas feitas à mão — para personalizar o visual.</p>
+          <a class="btn btn-outline btn-sm" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Decora%C3%A7%C3%B5es%20por%20Unha.">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento no WhatsApp
+          </a>
+        </article>
+      </div>
+
+      <!-- DIFERENCIAIS -->
+      <div class="differentials reveal">
+        <h3>Diferenciais do Studio Nails</h3>
+        <p>Um atendimento pensado para unir técnica de alto padrão, conforto e cuidado com a saúde das suas unhas.</p>
+        <div class="diff-grid">
+          <div class="diff-item">
+            <i class="fa-solid fa-crosshairs"></i>
+            <h4>Precisão técnica</h4>
+            <p>Cada etapa é executada com rigor e atenção ao detalhe para um acabamento impecável.</p>
+          </div>
+          <div class="diff-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h4>Luvas e ferramentas de precisão</h4>
+            <p>Protocolo de segurança e instrumentos adequados para cada técnica.</p>
+          </div>
+          <div class="diff-item">
+            <i class="fa-solid fa-couch"></i>
+            <h4>Ambiente acolhedor</h4>
+            <p>Espaço reconfortante para você relaxar durante o seu momento de cuidado.</p>
+          </div>
+          <div class="diff-item">
+            <i class="fa-solid fa-clock"></i>
+            <h4>Horário agendado respeitado</h4>
+            <p>Organização e pontualidade para que seu atendimento aconteça com calma e atenção.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GALERIA ======================= -->
+  <section class="section gallery" id="galeria">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Galeria de Trabalhos</span>
+        <h2>Resultados reais, técnica e acabamento</h2>
+        <p>Navegue pelas categorias e clique em qualquer imagem para ampliar.</p>
+      </div>
+
+      <!-- Categoria 1 -->
+      <div class="gallery-category reveal">
+        <div class="cat-header">
+          <div>
+            <span class="cat-tag">Categoria 01</span>
+            <h3>Alongamento</h3>
+            <p>Alongamento em gel / Polygel com ótima durabilidade, estrutura e naturalidade no dia a dia.</p>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel" data-carousel>
+            <div class="carousel-item"><img src="IMG-20261214-WA0104.jpg" alt="Alongamento em gel — trabalho 1" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0102.jpg" alt="Alongamento em gel — trabalho 2" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0105.jpg" alt="Alongamento em gel — trabalho 3" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0103.jpg" alt="Alongamento em gel — trabalho 4" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0108.jpg" alt="Alongamento em gel — trabalho 5" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0106.jpg" alt="Alongamento em gel — trabalho 6" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Categoria 2 -->
+      <div class="gallery-category reveal">
+        <div class="cat-header">
+          <div>
+            <span class="cat-tag">Categoria 02</span>
+            <h3>Esmaltação em Gel</h3>
+            <p>Esmaltação em gel nivelada com superfície uniforme, brilho espelhado e maior durabilidade sem lascar.</p>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel" data-carousel>
+            <div class="carousel-item"><img src="IMG-20261214-WA0116.jpg" alt="Esmaltação em gel — trabalho 1" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0115.jpg" alt="Esmaltação em gel — trabalho 2" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0112.jpg" alt="Esmaltação em gel — trabalho 3" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0117.jpg" alt="Esmaltação em gel — trabalho 4" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0118.jpg" alt="Esmaltação em gel — trabalho 5" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0113.jpg" alt="Esmaltação em gel — trabalho 6" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0110.jpg" alt="Esmaltação em gel — trabalho 7" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0109.jpg" alt="Esmaltação em gel — trabalho 8" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0114.jpg" alt="Esmaltação em gel — trabalho 9" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0111.jpg" alt="Esmaltação em gel — trabalho 10" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Categoria 3 -->
+      <div class="gallery-category reveal">
+        <div class="cat-header">
+          <div>
+            <span class="cat-tag">Categoria 03</span>
+            <h3>Alinhamento de Lâmina (Blindagem)</h3>
+            <p>Técnica russa de blindagem que reforça as unhas naturais para crescerem sem quebrar ou descamar — ideal para quem quer unhas naturais fortes em qualquer tamanho, disponível em tons como branquinho renda, nude, rosa translúcido, rosa nude, azul pastel e cor natural (com opção de esmaltar em gel).</p>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel" data-carousel>
+            <div class="carousel-item"><img src="IMG-20261214-WA0124.jpg" alt="Blindagem — trabalho 1" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0120.jpg" alt="Blindagem — trabalho 2" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0123.jpg" alt="Blindagem — trabalho 3" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0119.jpg" alt="Blindagem — trabalho 4" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0121.jpg" alt="Blindagem — trabalho 5" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0122.jpg" alt="Blindagem — trabalho 6" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Categoria 4 -->
+      <div class="gallery-category reveal">
+        <div class="cat-header">
+          <div>
+            <span class="cat-tag">Categoria 04</span>
+            <h3>Decorações por Unha</h3>
+            <p>Detalhes personalizados como pó perolado, francesa, folha de ouro/prata, lantejoulas, adesivos simples e decorações elaboradas/feitas à mão.</p>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel" data-carousel>
+            <div class="carousel-item"><img src="IMG-20261214-WA0124.jpg" alt="Decoração — trabalho 1" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0120.jpg" alt="Decoração — trabalho 2" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0123.jpg" alt="Decoração — trabalho 3" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0119.jpg" alt="Decoração — trabalho 4" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0121.jpg" alt="Decoração — trabalho 5" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0122.jpg" alt="Decoração — trabalho 6" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0126.jpg" alt="Decoração — trabalho 7" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0128.jpg" alt="Decoração — trabalho 8" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0130.jpg" alt="Decoração — trabalho 9" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0132.jpg" alt="Decoração — trabalho 10" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0133.jpg" alt="Decoração — trabalho 11" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0127.jpg" alt="Decoração — trabalho 12" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0131.jpg" alt="Decoração — trabalho 13" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0134.jpg" alt="Decoração — trabalho 14" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0125.jpg" alt="Decoração — trabalho 15" loading="lazy" /></div>
+            <div class="carousel-item"><img src="IMG-20261214-WA0129.jpg" alt="Decoração — trabalho 16" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <!-- ======================= CURSOS ======================= -->
+  <section class="section courses" id="cursos">
+    <div class="container">
+      <div class="courses-inner reveal">
+        <div class="courses-layout">
+          <div>
+            <span class="eyebrow">Formação Profissional</span>
+            <h2>Cursos e aperfeiçoamento em Nail Design</h2>
+            <p>
+              Aprenda com quem vive a técnica todos os dias. Os cursos da Sandra Foscarini foram estruturados para levar você do básico ao nível profissional/especialista, com foco em precisão, técnica russa e acabamento de alto padrão.
+            </p>
+            <ul class="courses-list">
+              <li><i class="fa-solid fa-check"></i> Manicura Russa: fundamentos, precisão e contorno de cutícula</li>
+              <li><i class="fa-solid fa-check"></i> Alinhamento de Lâmina (Blindagem) e saúde da unha natural</li>
+              <li><i class="fa-solid fa-check"></i> Esmaltação em Gel Nivelada: superfície uniforme e brilho espelhado</li>
+              <li><i class="fa-solid fa-check"></i> Alongamento em Gel / Polygel: estrutura, equilíbrio e naturalidade</li>
+              <li><i class="fa-solid fa-check"></i> Decorações por unha: do delicado ao artístico feito à mão</li>
+              <li><i class="fa-solid fa-check"></i> Postura profissional, biossegurança e experiência da cliente</li>
+            </ul>
+            <div class="courses-cta">
+              <a class="btn btn-primary" target="_blank" rel="noopener"
+                 href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20saber%20mais%20sobre%20os%20pr%C3%B3ximos%20cursos%2C%20turmas%2C%20conte%C3%BAdos%20e%20inscri%C3%A7%C3%B5es.">
+                <i class="fa-brands fa-whatsapp"></i> Quero saber sobre os cursos
+              </a>
+              <a class="btn btn-outline" href="#servicos">
+                <i class="fa-solid fa-circle-info"></i> Conhecer as técnicas
+              </a>
+            </div>
+          </div>
+
+          <div class="courses-side">
+            <div class="course-highlight">
+              <span class="ch-tag">Formação</span>
+              <h4>Do básico ao profissional</h4>
+              <p>Conteúdo progressivo para quem está começando ou deseja organizar a técnica desde o primeiro passo.</p>
+            </div>
+            <div class="course-highlight">
+              <span class="ch-tag">Aperfeiçoamento</span>
+              <h4>Especialização em técnica russa</h4>
+              <p>Aprimore precisão, acabamento e protocolos para elevar o nível dos seus atendimentos.</p>
+            </div>
+            <div class="course-highlight">
+              <span class="ch-tag">Prática</span>
+              <h4>Acabamento de alto padrão</h4>
+              <p>Foco em detalhes que fazem diferença no resultado final e na durabilidade dos serviços.</p>
+            </div>
+            <div class="course-highlight">
+              <span class="ch-tag">Evolução</span>
+              <h4>Mentoria e próximos passos</h4>
+              <p>Orientação para estruturar seus serviços, precificação e experiência da cliente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SOBRE ======================= -->
+  <section class="section about" id="sobre">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-photo reveal">
+          <img src="IMG-20261214-WA0097.jpg" alt="Sandra Foscarini — Nail Designer à frente do Sandra Foscarini Studio Nails" loading="lazy" />
+        </div>
+        <div class="about-content reveal reveal-delay-1">
+          <span class="eyebrow">Sobre a profissional</span>
+          <h2>Sandra Foscarini</h2>
+          <p>
+            Nail designer à frente do <strong>Sandra Foscarini Studio Nails</strong>, em Curitiba, com <strong>4 anos de atuação</strong> dedicados a unir técnica, cuidado e um atendimento acolhedor.
+          </p>
+          <p>
+            O trabalho é conduzido com uso de luvas e ferramentas de precisão, atenção aos detalhes e respeito ao horário agendado — tudo para que cada cliente tenha uma experiência calma, segura e com um acabamento impecável.
+          </p>
+          <p>
+            São <strong>59 avaliações com média 5,0 estrelas</strong> no Google, construídas com base na confiança e no cuidado com cada unha.
+          </p>
+
+          <div class="about-stats">
+            <div class="about-stat">
+              <strong>4</strong>
+              <span>anos em Curitiba</span>
+            </div>
+            <div class="about-stat">
+              <strong>5,0</strong>
+              <span>★ no Google</span>
+            </div>
+            <div class="about-stat">
+              <strong>59</strong>
+              <span>avaliações</span>
+            </div>
+          </div>
+
+          <a class="btn btn-primary" target="_blank" rel="noopener"
+             href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Conheci%20o%20Studio%20Nails%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio.">
+            <i class="fa-brands fa-whatsapp"></i> Agendar com a Sandra
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= AVALIAÇÕES ======================= -->
+  <section class="section reviews" id="avaliacoes">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Avaliações de Clientes</span>
+        <h2>O que dizem quem vive a experiência</h2>
+        <div class="reviews-summary">
+          <span class="stars">★★★★★</span>
+          <span>5,0 de média • 59 avaliações no Google</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal reveal-delay-1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"O espaço é muito reconfortante, além de que fui muito bem recepcionada e atendida. Lá fiz a blindagem e a esmaltação e o resultado superou as minhas expectativas. Recomendo a todos!!"</p>
+          <div class="review-author">
+            <span class="review-avatar">SK</span>
+            <div><strong>Sabrina Kimura</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Maravilhosa.....não largo mais ❤️ Delicada e detalhista do jeito que eu gosto, amo e indico, a melhor ❤️❤️"</p>
+          <div class="review-author">
+            <span class="review-avatar">MM</span>
+            <div><strong>Marinak Makeup</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-3">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Sandra é excelente no que faz, amei minhas unhas e o atendimento ❤️"</p>
+          <div class="review-author">
+            <span class="review-avatar">PF</span>
+            <div><strong>Patricia Fernandes</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-4">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Atendimento ótimo, bastante paciência atende no horário marcado , desenhos perfeitos super detalhista"</p>
+          <div class="review-author">
+            <span class="review-avatar">YC</span>
+            <div><strong>Yhasmin Custodio</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"maravilhosa, muito caprichosa, atenciosa,,super indico.Ficou perfeita minhas unhas.Ameiiiii 😍❤️"</p>
+          <div class="review-author">
+            <span class="review-avatar">RX</span>
+            <div><strong>Rosane Xavier</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Sandra é muito atenciosa e caprichosa, as unhas ficam lindas e duram bastante!"</p>
+          <div class="review-author">
+            <span class="review-avatar">DB</span>
+            <div><strong>Daiare Besen</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-3">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Que trabalho impecável! Estou apaixonada, tenho outras mãos agora kkkk a Sandra é super cuidadosa com cada detalhe, eu amei! Podem ir sem medo! ❤️"</p>
+          <div class="review-author">
+            <span class="review-avatar">NP</span>
+            <div><strong>Nathalia Pombo</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-4">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Primeira vez q fiz minha unha em gel, nunca havia mexido na unha por medo, mas quando resolvi fazer , pesquisei no Google e encontrei a Sandra!!! Fiquei encantada com o resultado, com o capricho, com a qualidade q ela entrega..."</p>
+          <div class="review-author">
+            <span class="review-avatar">SP</span>
+            <div><strong>Simone Pelegrino</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Excelente profissional, super cuidadosa, minhas cutículas ficaram impecáveis, o alongamento, esmaltação e decoração (que ela fez a mão, e não com adesivos) ficaram simples perfeitos!"</p>
+          <div class="review-author">
+            <span class="review-avatar">CO</span>
+            <div><strong>Camila Oliveira</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Amei o atendimento! 💕 Além de muito caprichosa e talentosa, ela sempre deixa minhas unhas impecáveis. Dá para ver o carinho e a dedicação em cada detalhe. Super recomendo! ✨❤️"</p>
+          <div class="review-author">
+            <span class="review-avatar">ME</span>
+            <div><strong>Maria Eduarda de Sá</strong><small>Avaliação no Google</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= LOCALIZAÇÃO ======================= -->
+  <section class="section location" id="localizacao">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Localização &amp; Contato</span>
+        <h2>Venha conhecer o Studio Nails</h2>
+        <p>Atendimento com horário agendado no Boqueirão, Curitiba - PR.</p>
+      </div>
+
+      <div class="location-layout">
+        <div class="location-info reveal">
+          <div class="location-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Endereço</h4>
+              <p>R. Prof. João Soares Barcelos, 2221<br />Boqueirão, Curitiba - PR, 81670-080</p>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp / Telefone</h4>
+              <p>(41) 9249-1138</p>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <i class="fa-brands fa-instagram"></i>
+            <div>
+              <h4>Instagram</h4>
+              <p>@sandrafoscarinistudionails</p>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a class="btn btn-primary" target="_blank" rel="noopener"
+               href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Nails.">
+              <i class="fa-brands fa-whatsapp"></i> Agendar no WhatsApp
+            </a>
+            <a class="btn btn-outline" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=R.+Prof.+Jo%C3%A3o+Soares+Barcelos%2C+2221+-+Boqueir%C3%A3o%2C+Curitiba+-+PR%2C+81670-080">
+              <i class="fa-solid fa-diamond-turn-right"></i> Como chegar / Abrir no Google Maps
+            </a>
+            <a class="btn btn-outline" target="_blank" rel="noopener"
+               href="https://www.instagram.com/sandrafoscarinistudionails?cnvx=anhieGh2dWQ3b3p5">
+              <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+            <a class="btn btn-outline" target="_blank" rel="noopener"
+               href="https://www.facebook.com/share/1BpuVAAdSC/">
+              <i class="fa-brands fa-facebook-f"></i> Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal reveal-delay-1">
+          <iframe
+            title="Mapa — Sandra Foscarini Studio Nails, R. Prof. João Soares Barcelos, 2221 - Boqueirão, Curitiba - PR"
+            src="https://www.google.com/maps?q=R.%20Prof.%20Jo%C3%A3o%20Soares%20Barcelos%2C%202221%20-%20Boqueir%C3%A3o%2C%20Curitiba%20-%20PR%2C%2081670-080&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="logo" aria-label="Sandra Foscarini Studio Nails">
+            <span class="logo-mark">SF</span>
+            <span class="logo-text">Sandra Foscarini<small>Studio Nails</small></span>
+          </a>
+          <p>
+            Nail designer em Curitiba (Boqueirão). Manicura Russa, Blindagem, Esmaltação em Gel Nivelada, Alongamento e Decorações com foco em precisão, saúde e acabamento.
+          </p>
+          <div class="footer-social">
+            <a href="https://wa.me/554192491138" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/sandrafoscarinistudionails?cnvx=anhieGh2dWQ3b3p5" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1BpuVAAdSC/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h5>Navegação</h5>
+          <div class="footer-links">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#avaliacoes">Avaliações</a>
+            <a href="#localizacao">Localização</a>
+          </div>
+        </div>
+
+        <div>
+          <h5>Serviços</h5>
+          <div class="footer-links">
+            <a href="#servicos">Manicura Russa</a>
+            <a href="#servicos">Alinhamento de Lâmina (Blindagem)</a>
+            <a href="#servicos">Esmaltação em Gel Nivelada</a>
+            <a href="#servicos">Alongamento (Gel / Polygel)</a>
+            <a href="#servicos">Decorações por Unha</a>
+            <a href="#cursos">Cursos &amp; Aperfeiçoamento</a>
+          </div>
+        </div>
+
+        <div>
+          <h5>Contato</h5>
+          <div class="footer-contact">
+            <a href="https://wa.me/554192491138" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> (41) 9249-1138
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=R.+Prof.+Jo%C3%A3o+Soares+Barcelos%2C+2221+-+Boqueir%C3%A3o%2C+Curitiba+-+PR%2C+81670-080" target="_blank" rel="noopener">
+              <i class="fa-solid fa-location-dot"></i> R. Prof. João Soares Barcelos, 2221 — Boqueirão, Curitiba - PR, 81670-080
+            </a>
+            <span><i class="fa-solid fa-star"></i> 5,0 (59 avaliações) • 4 anos de atuação</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Sandra Foscarini Studio Nails. Todos os direitos reservados.</span>
+        <span>Boqueirão, Curitiba - PR • Atendimento com horário agendado</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================= WHATSAPP FLOAT ======================= -->
+  <a class="whatsapp-float" target="_blank" rel="noopener"
+     href="https://wa.me/554192491138?text=Ol%C3%A1%2C%20Sandra!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Nails."
+     aria-label="Agendar pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ======================= SCRIPTS ======================= -->
+  <script>
+    /* ---------- ANO NO FOOTER ---------- */
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* ---------- HEADER SCROLL ---------- */
+    const header = document.getElementById('header');
+    const onScrollHeader = () => {
+      if (window.scrollY > 40) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    };
+    window.addEventListener('scroll', onScrollHeader, { passive: true });
+    onScrollHeader();
+
+    /* ---------- MENU MOBILE ---------- */
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const toggleMenu = () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    };
+    menuToggle.addEventListener('click', toggleMenu);
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (navLinks.classList.contains('open')) toggleMenu();
+      });
+    });
+
+    /* ---------- REVEAL ON SCROLL ---------- */
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach(el => revealObserver.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    /* ---------- CARROSSÉIS ---------- */
+    document.querySelectorAll('.carousel-wrap').forEach(wrap => {
+      const carousel = wrap.querySelector('[data-carousel]');
+      const prevBtn = wrap.querySelector('.prev');
+      const nextBtn = wrap.querySelector('.next');
+      if (!carousel) return;
+
+      const scrollAmount = () => {
+        const firstItem = carousel.querySelector('.carousel-item');
+        return firstItem ? firstItem.offsetWidth + 16 : 260;
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
+      });
+      if (nextBtn) nextBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+      });
+
+      /* Loop infinito suave ao final */
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          const atEnd = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 8;
+          if (atEnd) carousel.scrollTo({ left: 0, behavior: 'smooth' });
+        });
+      }
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          if (carousel.scrollLeft <= 8) {
+            carousel.scrollTo({ left: carousel.scrollWidth, behavior: 'smooth' });
+          }
+        });
+      }
+
+      /* Drag com mouse (desktop) */
+      let isDown = false, startX, scrollLeft;
+      carousel.addEventListener('mousedown', (e) => {
+        isDown = true;
+        carousel.style.cursor = 'grabbing';
+        startX = e.pageX - carousel.offsetLeft;
+        scrollLeft = carousel.scrollLeft;
+      });
+      carousel.addEventListener('mouseleave', () => { isDown = false; carousel.style.cursor = ''; });
+      carousel.addEventListener('mouseup', () => { isDown = false; carousel.style.cursor = ''; });
+      carousel.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - carousel.offsetLeft;
+        const walk = (x - startX) * 1.4;
+        carousel.scrollLeft = scrollLeft - walk;
+      });
+    });
+
+    /* ---------- LIGHTBOX ---------- */
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    const openLightbox = (src, alt) => {
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || '';
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    };
+    const closeLightbox = () => {
+      lightbox.classList.remove('active');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    };
+
+    document.querySelectorAll('.carousel-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        if (img) openLightbox(img.currentSrc || img.src, img.alt);
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    /* ---------- SMOOTH ANCHOR FALLBACK ---------- */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#' || targetId.length < 2) return;
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          const headerOffset = header.offsetHeight + 10;
+          const targetPos = target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
+          window.scrollTo({ top: targetPos, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
